@@ -11,9 +11,6 @@
   </ul>
 </div>
 <!--tech stack icons-->
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=Cloud y Deploy: aws, linux, bash, docker, kubernetes, terraform, heroku, githubactions, nginx, vercel, supabase | Frontend: html, css, tailwind, js, ts, react, nextjs, vite, figma | Backend: cs, dotnet, java, spring, go, nodejs, express, py, django | Bases de Datos (incluidas en tu lista): mongodb, mysql, postgres, dynamodb, redis | IDEs: vscode, idea, rider, visualstudio | Testing, Versionado y Otros: git, github, postman, vitest, jest, md&perline=14" />
   </a>
   ### Cloud & Deploy
   <a href="https://skillicons.dev">
