@@ -13,7 +13,7 @@
 <!--tech stack icons-->
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=aws,linux,bash,docker,kubernetes,terraform,heroku,mongodb,mysql,postgres,dynamodb,postman,nginx,cs,redis,git,github,githubactions,html,java,spring,go,js,md,nextjs,html,css,tailwind,nodejs,express,figma,react,ts,py,vscode,idea,rider,visualstudio&perline=14" />
+    <img src="https://skillicons.dev/icons?i=Cloud y Deploy: aws, linux, bash, docker, kubernetes, terraform, heroku, githubactions, nginx, vercel, supabase | Frontend: html, css, tailwind, js, ts, react, nextjs, vite, figma | Backend: cs, dotnet, java, spring, go, nodejs, express, py, django | Bases de Datos (incluidas en tu lista): mongodb, mysql, postgres, dynamodb, redis | IDEs: vscode, idea, rider, visualstudio | Testing, Versionado y Otros: git, github, postman, vitest, jest, md&perline=14" />
   </a>
 </p>
 <!-- Connect with me -->
