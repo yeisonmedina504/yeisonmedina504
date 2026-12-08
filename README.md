@@ -13,7 +13,7 @@
 <!--tech stack icons-->
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=aws,linux,bash,docker,kubernetes,terraform,heroku,firebase,mongodb,mysql,postgres,dynamodb,postman,nginx,cpp,cs,redis,git,github,githubactions,html,java,spring,go,js,md,materialui,nextjs,html,css,tailwind,bootstrap,nodejs,express,figma,react,ts,redux,py,vscode,idea,rider,visualstudio&perline=14" />
+    <img src="https://skillicons.dev/icons?i=aws,linux,bash,docker,kubernetes,terraform,heroku,mongodb,mysql,postgres,dynamodb,postman,nginx,cs,redis,git,github,githubactions,html,java,spring,go,js,md,nextjs,html,css,tailwind,nodejs,express,figma,react,ts,py,vscode,idea,rider,visualstudio&perline=14" />
   </a>
 </p>
 <!-- Connect with me -->
