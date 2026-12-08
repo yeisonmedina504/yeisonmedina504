@@ -11,6 +11,7 @@
   </ul>
 </div>
 <!--tech stack icons-->
+<p>
   ### Cloud & Deploy
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=aws,linux,bash,docker,kubernetes,terraform,heroku,githubactions,nginx,vercel,supabase" />
