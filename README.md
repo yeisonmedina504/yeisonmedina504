@@ -25,7 +25,7 @@
 
   ### Backend & Databases
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=cs,dotnet,go,nodejs,express,py,django,mongodb,mysql,postgres,oracle,dynamodb,redis" />
+    <img src="https://skillicons.dev/icons?i=cs,dotnet,go,nodejs,express,py,django,mongodb,mysql,postgres,sqlserver,dynamodb,redis" />
   </a>
 
   ### IDEs & Tools and Testing
