@@ -25,12 +25,12 @@
 
   ### Backend & Databases
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=cs,dotnet,java,spring,go,nodejs,express,py,django,mongodb,mysql,postgres,oracle,dynamodb,redis" />
+    <img src="https://skillicons.dev/icons?i=cs,dotnet,go,nodejs,express,py,django,mongodb,mysql,postgres,oracle,dynamodb,redis" />
   </a>
 
   ### IDEs & Tools and Testing
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,github,postman,vitest,jest,md,vscode,idea,rider,visualstudio&perline=14" />
+    <img src="https://skillicons.dev/icons?i=git,github,postman,vitest,jest,md,vscode,rider,visualstudio&perline=14" />
   </a>
 </p>
 <!-- Connect with me -->
