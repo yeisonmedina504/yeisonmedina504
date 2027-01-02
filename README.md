@@ -15,7 +15,7 @@
   
   ### Cloud & Deploy
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=aws,azure,linux,bash,docker,kubernetes,terraform,heroku,githubactions,nginx,vercel,supabase" />
+    <img src="https://skillicons.dev/icons?i=aws,linux,bash,docker,kubernetes,terraform,heroku,githubactions,nginx,vercel,supabase" />
   </a>
 
   ### Frontend
@@ -25,12 +25,12 @@
 
   ### Backend & Databases
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=cs,dotnet,go,nodejs,express,py,django,mongodb,mysql,postgres,dynamodb,redis" />
+    <img src="https://skillicons.dev/icons?i=java,spring,androidstudio,python,mongodb,mysql,postgres,redis" />
   </a>
 
   ### IDEs & Tools and Testing
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,github,postman,vitest,jest,md,vscode,rider,visualstudio&perline=14" />
+    <img src="https://skillicons.dev/icons?i=git,github,postman,vitest,jest,md,vscode,idea&perline=14" />
   </a>
 </p>
 <!-- Connect with me -->
