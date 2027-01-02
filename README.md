@@ -20,17 +20,17 @@
 
   ### Frontend
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css,tailwind,js,ts,react,nextjs,vite,figma" />
+    <img src="https://skillicons.dev/icons?i=html,css,tailwind,js,ts,react,nextjs" />
   </a>
 
   ### Backend & Databases
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=java,spring,androidstudio,python,mongodb,mysql,postgres,redis" />
+    <img src="https://skillicons.dev/icons?i=java,spring,kotlin,androidstudio,python,mysql,postgres,mongodb,redis" />
   </a>
 
   ### IDEs & Tools and Testing
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,github,postman,vitest,jest,md,vscode,idea&perline=14" />
+    <img src="https://skillicons.dev/icons?i=git,github,postman,jenkins,vite,vitest,jest,md,vscode,idea&perline=14" />
   </a>
 </p>
 <!-- Connect with me -->
